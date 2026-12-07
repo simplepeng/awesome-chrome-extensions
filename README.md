@@ -23,6 +23,7 @@
 - [Postman](https://chrome.google.com/webstore/detail/postman/fhbjgbiflinjbdggehcddcbncdddomop) API自动化测试工具，支持多种请求方式
 - [Proxy SwitchyOmega](https://chrome.google.com/webstore/detail/proxy-switchyomega/padekgcemlokbadohgkifijomclgjgif) 轻松快捷地管理和切换多个代理设置
 - [Secure Shell](https://chrome.google.com/webstore/detail/secure-shell/pnhechapfaindjhompbnflcldabbghjo) 在Chrome中运行的终端模拟器和SSH客户端
+- [UnReposter](https://chromewebstore.google.com/detail/unreposter-repost-remover/nhmpbbpmbfnllcfafikcdiheoeafooba) 批量删除你在 TikTok 和 Instagram 上的转发
 - [Video Downloader Pro](https://chrome.google.com/webstore/detail/video-downloader-pro/ilppkoakomgpcblpemgbloapenijdcho) 从任何网站中下载视频和音乐的插件，简单，快速而且免费
 - [Vysor](https://chrome.google.com/webstore/detail/vysor/gidgenkbbabolejbgbpnhbimgjbffefm) Android 屏幕共享工具 ，Android开发者利器啊！
 - [掘金](https://chrome.google.com/webstore/detail/%E6%8E%98%E9%87%91/lecdifefmmfjnjjinhaennhdlmcaeeeb) 为设计师、程序员、产品经理每日发现优质内容
